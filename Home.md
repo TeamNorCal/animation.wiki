@@ -1,0 +1,1 @@
+Documentation and general brainstorming about animation-related stuff.
